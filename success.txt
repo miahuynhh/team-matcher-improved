@@ -1,0 +1,2 @@
+The LLM is successful for the most part. It generates a team formation system that successfully parses the csv file, identifies mutual subteams, honors the students' rankings, and assigns optimal projects. It also successfully generates a report detailing helpful results like 62.1% of students getting their first choice.
+I found that developing a prompt plan for the LLM to be extremely useful because it makes sure every step incrementally builds on top of the previous one, and that there is no orphaned code. The system also has built-in testing.

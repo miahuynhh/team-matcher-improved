@@ -1,0 +1,52 @@
+2025-10-15 05:33:42 - INFO - Logging configured: level=INFO, file=team_formation.log
+2025-10-15 05:33:42 - INFO - ======================================================================
+2025-10-15 05:33:42 - INFO - Team Formation System
+2025-10-15 05:33:42 - INFO - ======================================================================
+2025-10-15 05:33:42 - INFO - Input file: cse403-preferences.csv
+2025-10-15 05:33:42 - INFO - Output file: out.csv
+2025-10-15 05:33:42 - INFO - Verbose mode: False
+2025-10-15 05:33:42 - INFO - Generate report: True
+2025-10-15 05:33:42 - INFO - ======================================================================
+
+2025-10-15 05:33:42 - INFO - Reading preferences from: cse403-preferences.csv
+2025-10-15 05:33:42 - WARNING - 
+⚠️  Unmatched Subteams/Individuals:
+2025-10-15 05:33:42 - WARNING -   Total unmatched: 10
+2025-10-15 05:33:42 - WARNING -   Unmatched people (10): ahanaroy, vishksat, dmj65432, lberna, aryan08, dmaring, tomaszmi, kiann2, zliu44, dpetkau
+2025-10-15 05:33:42 - INFO - 
+--- Data Quality Issues Summary ---
+2025-10-15 05:33:42 - WARNING - Found 21 issue(s):
+
+2025-10-15 05:33:42 - WARNING - Unknown Netids In Subteams: 6
+2025-10-15 05:33:42 - WARNING -   - lizhao: team member 'mayaoden' not found in student list
+2025-10-15 05:33:42 - WARNING -   - junhez: team member 'mayaoden' not found in student list
+2025-10-15 05:33:42 - WARNING -   - shelb2: team member 'mayaoden' not found in student list
+2025-10-15 05:33:42 - WARNING -   ... and 3 more
+2025-10-15 05:33:42 - WARNING - 
+2025-10-15 05:33:42 - WARNING - Fuzzy Matched Netids: 12
+2025-10-15 05:33:42 - WARNING -   - shaank22: 'pfg1995' fuzzy matched to 'Pfg1995' (score: 1.00)
+2025-10-15 05:33:42 - WARNING -   - smoshe: 'pfg1995' fuzzy matched to 'Pfg1995' (score: 1.00)
+2025-10-15 05:33:42 - WARNING -   - aryan08: 'pfg1995' fuzzy matched to 'Pfg1995' (score: 1.00)
+2025-10-15 05:33:42 - WARNING -   ... and 9 more
+2025-10-15 05:33:42 - WARNING - 
+2025-10-15 05:33:42 - WARNING - Case Normalization: 3
+2025-10-15 05:33:42 - WARNING -   - dchiem: team member 'Adgarg12' normalized to 'adgarg12'
+2025-10-15 05:33:42 - WARNING -   - gcarls4: team member 'Jhuynh18' normalized to 'jhuynh18'
+2025-10-15 05:33:42 - WARNING -   - imlimasi: team member 'Adgarg12' normalized to 'adgarg12'
+2025-10-15 05:33:42 - WARNING - 
+2025-10-15 05:33:42 - INFO - 
+======================================================================
+2025-10-15 05:33:42 - INFO - TEAM FORMATION COMPLETED SUCCESSFULLY
+2025-10-15 05:33:42 - INFO - ======================================================================
+2025-10-15 05:33:42 - INFO - 
+Summary:
+2025-10-15 05:33:42 - INFO -   ✓ Output CSV: out.csv
+2025-10-15 05:33:42 - INFO -   ✓ CSV validation: PASSED
+2025-10-15 05:33:42 - INFO -   ✓ Report: report.txt
+2025-10-15 05:33:42 - INFO -   ✓ Log file: team_formation.log
+2025-10-15 05:33:42 - INFO -   ✓ Teams formed: 14
+2025-10-15 05:33:42 - INFO -   ✓ Students placed: 77/87
+2025-10-15 05:33:42 - WARNING -   ⚠ Students unmatched: 10
+2025-10-15 05:33:42 - WARNING -      (See report.txt for details)
+2025-10-15 05:33:42 - INFO - 
+======================================================================

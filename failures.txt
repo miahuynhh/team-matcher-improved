@@ -1,0 +1,1 @@
+The LLM fails to assign all students into a group. There are unmatched students left at the end of the program running because these students have no overlapping project preferences. The algorithm could be improved.
